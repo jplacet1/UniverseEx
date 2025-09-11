@@ -1,15 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { Header } from '../components/header';
+import { Header } from '../components/header'
 import Footer from "@/components/footer";
-import { Montserrat } from 'next/font/google';
-
-// Configura a fonte Montserrat
-const montserrat = Montserrat({
-  subsets: ['latin'],
-  weight: ['400','500','600','700'], // escolha os pesos que quiser
-  variable: '--font-montserrat', // opcional, se quiser usar CSS var()
-});
 
 export const metadata: Metadata = {
   title: "✦UniverseEx",
@@ -22,8 +14,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={montserrat.className}>
-      <body>
+    <html lang="en">
+      <body className="font-sans">
         <Header/>
         {children}
         <Footer/>
@@ -31,4 +23,3 @@ export default function RootLayout({
     </html>
   );
 }
-

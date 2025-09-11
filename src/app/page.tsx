@@ -57,7 +57,7 @@ export default function Home() {
           onChange={(e) => { setRover(e.target.value); setCamera('') }}
           className='bg-zinc-900 text-zinc-200 border border-zinc-700 rounded-xl px-4 py-2
           focus:outline-none focus:ring-2 focus:ring-indigo-400 focus:border-indigo-400
-          transition duration-200 hover:border-indigo-400 cursor-pointer'>
+          transition duration-200 hover:border-indigo-400 cursor-pointer font-bold '>
           <option value="curiosity">Curiosity</option>
           <option value="opportunity">Opportunity</option>
           <option value="spirit">Spirit</option>
@@ -68,7 +68,7 @@ export default function Home() {
           onChange={(e) => setCamera(e.target.value)}
           className="bg-zinc-900 text-zinc-200 border border-zinc-700 rounded-xl px-4 py-2
           focus:outline-none focus:ring-2 focus:ring-indigo-400 focus:border-indigo-400
-          transition duration-200 hover:border-indigo-400 cursor-pointer">
+          transition duration-200 hover:border-indigo-400 cursor-pointer font-bold">
           <option value="">Todas as Câmeras</option>
           {camerasByRover[rover].map((cam) => (
             <option key={cam} value={cam}>{cam}</option>
